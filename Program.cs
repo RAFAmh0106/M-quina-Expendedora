@@ -22,6 +22,7 @@ namespace Máquina_Expendedora
             //Inicia el ciclo del menu
             do
             {
+                Console.Clear();
                 Console.WriteLine("=====================================");
                 Console.WriteLine("-- Maquina Expendedora --");
                 Console.WriteLine("=====================================\n");
@@ -31,6 +32,7 @@ namespace Máquina_Expendedora
                 Console.WriteLine("4.Salir");
                 Console.Write("\nSeleccione una opción:");
                 opcion= Convert.ToInt32(Console.ReadLine());
+                Console.Clear();
 
                 switch (opcion)
                 {
